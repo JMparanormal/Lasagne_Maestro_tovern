@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lasagne Maestro | Malé talianske bistro v Bratislave</title>
+  <meta name="description" content="Lasagne Maestro je malé talianske bistro a tavernička v Bratislave. Lasagne, káva, víno, pivo, dezerty a príjemné posedenie bez pretvárky." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700;800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Preskočiť na obsah</a>
+
+  <header class="topbar" data-header>
+    <a class="brand" href="#top" aria-label="Lasagne Maestro domov">
+      <img src="logo-lasagne-maestro.png" alt="Lasagne Maestro logo" />
+      <span>Lasagne Maestro</span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-label="Otvoriť menu" aria-expanded="false" data-nav-toggle>
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav" data-nav>
+      <a href="#o-nas">O nás</a>
+      <a href="#ponuka">Ponuka</a>
+      <a href="#galeria">Galéria</a>
+      <a href="#team">Tím</a>
+      <a href="#rezervacia">Rezervácia</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-copy reveal">
+        <p class="label">malá talianska tavernička</p>
+        <h1>Príďte len tak. Na lasagne, kávu, víno alebo pivo.</h1>
+        <p class="lead">
+          Lasagne Maestro je príjemné bistro, ktoré sa nehrá na veľké gestá. Chceme, aby sa u nás každý cítil vítaný — či príde na obed, večerné víno, rýchle espresso alebo dlhé posedenie s priateľmi.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#rezervacia">Rezervovať stôl</a>
+          <a class="button secondary" href="#ponuka">Pozrieť ponuku</a>
+        </div>
+        <div class="quick-info" aria-label="Rýchle informácie">
+          <span>Lasagne</span>
+          <span>Káva</span>
+          <span>Víno</span>
+          <span>Pivo</span>
+          <span>Terasa</span>
+        </div>
+      </div>
+
+      <div class="hero-photos reveal" aria-label="Fotky bistra">
+        <img class="photo-main" src="exterier-terasa.png" alt="Terasa Lasagne Maestro" />
+        <img class="photo-small one" src="interier-bistro.png" alt="Útulný interiér bistra Lasagne Maestro" />
+        <img class="photo-small two" src="interier-atmosfera.png" alt="Stoly, sviečky a atmosféra v bistre" />
+      </div>
+    </section>
+
+    <section class="notice-strip" aria-label="Charakter podniku">
+      <p>Nie sme formálne miesto. Sme susedské talianske bistro, kde sa dá prísť aj bez veľkého plánovania.</p>
+    </section>
+
+    <section class="about section" id="o-nas">
+      <div class="container about-grid">
+        <div class="section-intro reveal">
+          <p class="label dark">o nás</p>
+          <h2>Jednoduché jedlo, teplé svetlo a pocit, že ste medzi svojimi.</h2>
+        </div>
+        <div class="about-text reveal">
+          <p>
+            Predstavte si malú taliansku taverničku. Drevo, zeleň, vôňa paradajok, pohár vína na stole a obsluha, ktorá sa normálne usmeje. Presne tak chceme pôsobiť.
+          </p>
+          <p>
+            Lasagne sú naša hlavná vec, ale nie jediný dôvod prísť. Zastavte sa na kávu, domáci dezert, pohár vína, pivo alebo večeru, keď máte chuť na niečo poctivé a bez zbytočnej okázalosti.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="tiles section" id="ponuka">
+      <div class="container">
+        <div class="section-intro center reveal">
+          <p class="label dark">čo u nás nájdete</p>
+          <h2>Ponuka pre obyčajný deň aj príjemný večer.</h2>
+          <p>Krátko, zrozumiteľne a tak, aby si vybral človek, ktorý prišiel hladný, aj ten, kto sa chce len na chvíľu zastaviť.</p>
+        </div>
+
+        <div class="offer-grid">
+          <article class="offer-card red reveal">
+            <span>01</span>
+            <h3>Lasagne</h3>
+            <p>klasické, syrové, hubové aj sezónne — teplé, sýte a poctivé</p>
+          </article>
+          <article class="offer-card green reveal">
+            <span>02</span>
+            <h3>Káva a dezert</h3>
+            <p>espresso, cappuccino, tiramisu a sladká bodka po obede</p>
+          </article>
+          <article class="offer-card blue reveal">
+            <span>03</span>
+            <h3>Víno a pivo</h3>
+            <p>pohár k večeru, fľaša pre stôl alebo pivo bez zbytočných póz</p>
+          </article>
+          <article class="offer-card yellow reveal">
+            <span>04</span>
+            <h3>Terasa</h3>
+            <p>posedieť vonku, pozorovať ulicu a dať si niečo dobré</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-board section">
+      <div class="container board-grid">
+        <div class="board-copy reveal">
+          <p class="label">malá karta</p>
+          <h2>Niečo na tanier, niečo do pohára.</h2>
+          <p>Ukážkové položky vieme neskôr upraviť podľa reálneho menu, dennej ponuky a cien.</p>
+        </div>
+        <div class="board reveal" aria-label="Ukážkové menu">
+          <div class="menu-line">
+            <div>
+              <h3>Lasagne Classico</h3>
+              <p>ragú, bešamel, parmezán, mozzarella</p>
+            </div>
+            <strong>12,90 €</strong>
+          </div>
+          <div class="menu-line">
+            <div>
+              <h3>Lasagne Funghi</h3>
+              <p>huby, krém, bylinky, syr</p>
+            </div>
+            <strong>13,90 €</strong>
+          </div>
+          <div class="menu-line">
+            <div>
+              <h3>Tiramisu</h3>
+              <p>mascarpone, espresso, kakao</p>
+            </div>
+            <strong>5,90 €</strong>
+          </div>
+          <div class="menu-line">
+            <div>
+              <h3>Espresso / Cappuccino</h3>
+              <p>na rýchle zastavenie aj dlhšie posedenie</p>
+            </div>
+            <strong>od 2,20 €</strong>
+          </div>
+          <div class="menu-line">
+            <div>
+              <h3>Víno / Pivo</h3>
+              <p>k lasagniam, k debate alebo len tak</p>
+            </div>
+            <strong>od 3,00 €</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery section" id="galeria">
+      <div class="container">
+        <div class="section-intro reveal">
+          <p class="label dark">ako to u nás vyzerá</p>
+          <h2>Malé miesto s vlastnou náladou.</h2>
+        </div>
+        <div class="gallery-grid">
+          <figure class="reveal wide">
+            <img src="exterier-terasa.png" alt="Terasa Lasagne Maestro" />
+            <figcaption>Terasa na pokojné posedenie</figcaption>
+          </figure>
+          <figure class="reveal">
+            <img src="interier-bistro.png" alt="Interiér Lasagne Maestro" />
+            <figcaption>Útulné bistro bez formálnosti</figcaption>
+          </figure>
+          <figure class="reveal">
+            <img src="interier-atmosfera.png" alt="Atmosféra pri stole v Lasagne Maestro" />
+            <figcaption>Stôl, svetlo a dobrá nálada</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="team section" id="team">
+      <div class="container team-layout">
+        <div class="team-card intro reveal">
+          <p class="label dark">kto sme</p>
+          <h2>Tím, ktorý drží miesto pri zemi.</h2>
+          <p>Žiadne veľké divadlo. Len ľudia, ktorí varia, nosia na stôl, zdravia hostí a chcú, aby sa každý cítil normálne a príjemne.</p>
+        </div>
+        <article class="team-card reveal">
+          <span>Kuchyňa</span>
+          <h3>Chuť a poctivosť</h3>
+          <p>recepty, suroviny, vôňa zapečených lasagní</p>
+        </article>
+        <article class="team-card reveal">
+          <span>Servis</span>
+          <h3>Vítaní sú všetci</h3>
+          <p>káva, víno, pivo, odporúčanie aj obyčajné „nech sa páči“</p>
+        </article>
+        <article class="team-card reveal">
+          <span>Príbeh</span>
+          <h3>Prečo Lasagne Maestro?</h3>
+          <p>sem doplníme krátky reálny príbeh majiteľov alebo tímu</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="reservation section" id="rezervacia">
+      <div class="container reservation-grid">
+        <div class="reservation-text reveal">
+          <p class="label">rezervácia</p>
+          <h2>Napíšte nám cez WhatsApp.</h2>
+          <p>
+            Vyplňte formulár a otvorí sa pripravená WhatsApp správa. Rezervácia platí po potvrdení z našej strany.
+          </p>
+          <div class="contact-box">
+            <strong>Lasagne Maestro</strong>
+            <span>Heyduková 12, Bratislava</span>
+            <span>otváracie hodiny doplníme</span>
+          </div>
+        </div>
+
+        <form class="reservation-form reveal" data-reservation-form>
+          <label>
+            Meno
+            <input type="text" name="name" placeholder="Vaše meno" required />
+          </label>
+          <label>
+            Telefón
+            <input type="tel" name="phone" placeholder="+421..." required />
+          </label>
+          <div class="form-two">
+            <label>
+              Dátum
+              <input type="date" name="date" required />
+            </label>
+            <label>
+              Čas
+              <input type="time" name="time" required />
+            </label>
+          </div>
+          <div class="form-two">
+            <label>
+              Počet osôb
+              <select name="people" required>
+                <option value="1 osoba">1 osoba</option>
+                <option value="2 osoby" selected>2 osoby</option>
+                <option value="3 osoby">3 osoby</option>
+                <option value="4 osoby">4 osoby</option>
+                <option value="5 osôb">5 osôb</option>
+                <option value="6+ osôb">6+ osôb</option>
+              </select>
+            </label>
+            <label>
+              Miesto
+              <select name="place" required>
+                <option value="Nechám na vás">Nechám na vás</option>
+                <option value="Interiér">Interiér</option>
+                <option value="Terasa">Terasa</option>
+              </select>
+            </label>
+          </div>
+          <label>
+            Poznámka
+            <textarea name="note" rows="4" placeholder="Napr. prídeme len na víno, kočík, alergia, oslava..."></textarea>
+          </label>
+          <button class="button primary full" type="submit">Odoslať cez WhatsApp</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="logo-lasagne-maestro.png" alt="Lasagne Maestro logo" />
+        <p>Malé talianske bistro, kde sa dá prísť na lasagne, kávu, víno, pivo a pokojné posedenie.</p>
+      </div>
+      <div>
+        <h3>Kontakt</h3>
+        <p>Heyduková 12<br>Bratislava</p>
+      </div>
+      <div>
+        <h3>Sledujte nás</h3>
+        <p>Facebook<br>Instagram<br>WhatsApp</p>
+      </div>
+    </div>
+    <div class="footer-bottom">© <span data-year></span> Lasagne Maestro. Všetci sú vítaní.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
